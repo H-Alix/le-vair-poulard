@@ -15,7 +15,8 @@ public class Joueur {
         // Sorts connus au depart
         sorts.add(new Sort("Expelliarmus", 0));
         sorts.add(new Sort("Wingardium Leviosa", -10));
-        sorts.add(new Sort("AVADA KEDAVRA", -999999999));
+        sorts.add(new Sort("AVADA KEDAVRA", 999999999));
+        sorts.add(new Sort("AK-47", 10));
     }
 
     public String getNom() { return nom; }
